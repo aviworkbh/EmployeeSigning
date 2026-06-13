@@ -1,0 +1,14 @@
+C:\Users\home\Desktop\study\repos\EmployeeSigning\EmployeeSigning\bin\Debug\netcoreapp3.1\EmployeeSigning.exe
+C:\Users\home\Desktop\study\repos\EmployeeSigning\EmployeeSigning\bin\Debug\netcoreapp3.1\EmployeeSigning.deps.json
+C:\Users\home\Desktop\study\repos\EmployeeSigning\EmployeeSigning\bin\Debug\netcoreapp3.1\EmployeeSigning.runtimeconfig.json
+C:\Users\home\Desktop\study\repos\EmployeeSigning\EmployeeSigning\bin\Debug\netcoreapp3.1\EmployeeSigning.runtimeconfig.dev.json
+C:\Users\home\Desktop\study\repos\EmployeeSigning\EmployeeSigning\bin\Debug\netcoreapp3.1\EmployeeSigning.dll
+C:\Users\home\Desktop\study\repos\EmployeeSigning\EmployeeSigning\bin\Debug\netcoreapp3.1\EmployeeSigning.pdb
+C:\Users\home\Desktop\study\repos\EmployeeSigning\EmployeeSigning\obj\Debug\netcoreapp3.1\EmployeeSigning.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\home\Desktop\study\repos\EmployeeSigning\EmployeeSigning\obj\Debug\netcoreapp3.1\EmployeeSigning.AssemblyInfoInputs.cache
+C:\Users\home\Desktop\study\repos\EmployeeSigning\EmployeeSigning\obj\Debug\netcoreapp3.1\EmployeeSigning.AssemblyInfo.cs
+C:\Users\home\Desktop\study\repos\EmployeeSigning\EmployeeSigning\obj\Debug\netcoreapp3.1\EmployeeSigning.csproj.CoreCompileInputs.cache
+C:\Users\home\Desktop\study\repos\EmployeeSigning\EmployeeSigning\obj\Debug\netcoreapp3.1\EmployeeSigning.sourcelink.json
+C:\Users\home\Desktop\study\repos\EmployeeSigning\EmployeeSigning\obj\Debug\netcoreapp3.1\EmployeeSigning.dll
+C:\Users\home\Desktop\study\repos\EmployeeSigning\EmployeeSigning\obj\Debug\netcoreapp3.1\EmployeeSigning.pdb
+C:\Users\home\Desktop\study\repos\EmployeeSigning\EmployeeSigning\obj\Debug\netcoreapp3.1\EmployeeSigning.genruntimeconfig.cache
